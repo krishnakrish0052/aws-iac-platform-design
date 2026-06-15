@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <style>
+      .bg { fill: #f7f8fb; }
+      .title { font: 700 36px Arial, sans-serif; fill: #1b1f2a; }
+      .subtitle { font: 400 18px Arial, sans-serif; fill: #4a5568; }
+      .label { font: 700 18px Arial, sans-serif; fill: #1b1f2a; }
+      .text { font: 400 15px Arial, sans-serif; fill: #2d3748; }
+      .small { font: 400 13px Arial, sans-serif; fill: #4a5568; }
+      .box { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; rx: 8; }
+      .blue { fill: #e8f2ff; stroke: #4f83cc; }
+      .green { fill: #eaf7ef; stroke: #3d8f5a; }
+      .amber { fill: #fff4dc; stroke: #c58a1e; }
+      .red { fill: #fff0f0; stroke: #cc5a5a; }
+      .purple { fill: #f0ecff; stroke: #7a68cc; }
+      .line { stroke: #56657a; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+      .dashed { stroke-dasharray: 7 6; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#56657a"/>
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1600" height="900"/>
+  <text class="title" x="60" y="70">AWS Infrastructure Provisioning Platform</text>
+  <text class="subtitle" x="60" y="105">Terraform modules, Terragrunt live configuration, GitHub Actions OIDC, and AWS multi-account governance</text>
+
+  <rect class="box blue" x="60" y="150" width="420" height="270"/>
+  <text class="label" x="90" y="190">GitHub platform control plane</text>
+  <text class="text" x="90" y="230">Platform modules</text>
+  <text class="text" x="90" y="260">Terragrunt live repository</text>
+  <text class="text" x="90" y="290">Reusable Actions workflows</text>
+  <text class="text" x="90" y="320">Application infra repositories</text>
+  <text class="text" x="90" y="350">Self-service catalog templates</text>
+  <text class="small" x="90" y="385">PRs produce plans, policy checks, and reviewed applies</text>
+
+  <rect class="box purple" x="590" y="150" width="400" height="270"/>
+  <text class="label" x="620" y="190">CI/CD and identity path</text>
+  <text class="text" x="620" y="230">GitHub Actions reusable workflows</text>
+  <text class="text" x="620" y="260">OIDC token exchange</text>
+  <text class="text" x="620" y="290">Plan, apply, and drift roles</text>
+  <text class="text" x="620" y="320">Environment approvals for Prod</text>
+  <text class="text" x="620" y="350">Plan artifacts and PR comments</text>
+  <text class="small" x="620" y="385">No static AWS access keys in GitHub</text>
+
+  <rect class="box amber" x="1110" y="150" width="430" height="270"/>
+  <text class="label" x="1140" y="190">AWS organization governance</text>
+  <text class="text" x="1140" y="230">Organizations, OUs, SCPs</text>
+  <text class="text" x="1140" y="260">Control Tower or Account Factory</text>
+  <text class="text" x="1140" y="290">IAM Identity Center groups</text>
+  <text class="text" x="1140" y="320">Audit and log archive accounts</text>
+  <text class="text" x="1140" y="350">Security Hub, GuardDuty, Config</text>
+  <text class="small" x="1140" y="385">Central guardrails, local account blast radius</text>
+
+  <rect class="box green" x="60" y="515" width="460" height="345"/>
+  <text class="label" x="90" y="555">BU-A workload accounts</text>
+  <rect class="box" x="90" y="585" width="120" height="220"/>
+  <text class="label" x="120" y="625">Dev</text>
+  <text class="small" x="105" y="665">State bucket</text>
+  <text class="small" x="105" y="695">Deploy roles</text>
+  <text class="small" x="105" y="725">Baseline</text>
+  <text class="small" x="105" y="755">App stacks</text>
+  <rect class="box" x="230" y="585" width="120" height="220"/>
+  <text class="label" x="257" y="625">Stage</text>
+  <text class="small" x="245" y="665">State bucket</text>
+  <text class="small" x="245" y="695">Deploy roles</text>
+  <text class="small" x="245" y="725">Baseline</text>
+  <text class="small" x="245" y="755">App stacks</text>
+  <rect class="box" x="370" y="585" width="120" height="220"/>
+  <text class="label" x="402" y="625">Prod</text>
+  <text class="small" x="385" y="665">State bucket</text>
+  <text class="small" x="385" y="695">Deploy roles</text>
+  <text class="small" x="385" y="725">Baseline</text>
+  <text class="small" x="385" y="755">App stacks</text>
+
+  <rect class="box green" x="570" y="515" width="460" height="345"/>
+  <text class="label" x="600" y="555">BU-B workload accounts</text>
+  <rect class="box" x="600" y="585" width="120" height="220"/>
+  <text class="label" x="630" y="625">Dev</text>
+  <text class="small" x="615" y="665">State bucket</text>
+  <text class="small" x="615" y="695">Deploy roles</text>
+  <text class="small" x="615" y="725">Baseline</text>
+  <text class="small" x="615" y="755">App stacks</text>
+  <rect class="box" x="740" y="585" width="120" height="220"/>
+  <text class="label" x="767" y="625">Stage</text>
+  <text class="small" x="755" y="665">State bucket</text>
+  <text class="small" x="755" y="695">Deploy roles</text>
+  <text class="small" x="755" y="725">Baseline</text>
+  <text class="small" x="755" y="755">App stacks</text>
+  <rect class="box" x="880" y="585" width="120" height="220"/>
+  <text class="label" x="912" y="625">Prod</text>
+  <text class="small" x="895" y="665">State bucket</text>
+  <text class="small" x="895" y="695">Deploy roles</text>
+  <text class="small" x="895" y="725">Baseline</text>
+  <text class="small" x="895" y="755">App stacks</text>
+
+  <rect class="box green" x="1080" y="515" width="460" height="345"/>
+  <text class="label" x="1110" y="555">BU-C and future BUs</text>
+  <text class="text" x="1110" y="605">Same account baseline</text>
+  <text class="text" x="1110" y="640">Same module APIs</text>
+  <text class="text" x="1110" y="675">Same reusable workflows</text>
+  <text class="text" x="1110" y="710">BU-specific overlays</text>
+  <text class="text" x="1110" y="745">No shared Terraform state</text>
+  <text class="text" x="1110" y="780">Independent blast radius</text>
+
+  <path class="line" d="M480 285 C535 285 540 285 590 285"/>
+  <path class="line" d="M990 285 C1040 285 1055 285 1110 285"/>
+  <path class="line" d="M790 420 C745 465 420 470 290 515"/>
+  <path class="line" d="M815 420 C820 465 805 470 800 515"/>
+  <path class="line" d="M845 420 C940 465 1180 470 1310 515"/>
+  <path class="line dashed" d="M1325 420 C1335 455 1335 480 1330 515"/>
+
+</svg>

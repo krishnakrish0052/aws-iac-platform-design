@@ -1,0 +1,7 @@
+.DS_Store
+*.tmp
+*.log
+node_modules/
+.terraform/
+.terraform.lock.hcl
+assessment_task.txt

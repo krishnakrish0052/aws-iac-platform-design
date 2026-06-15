@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="850" viewBox="0 0 1600 850">
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .title { font: 700 34px Arial, sans-serif; fill: #172033; }
+      .subtitle { font: 400 18px Arial, sans-serif; fill: #4b5b70; }
+      .section { font: 700 20px Arial, sans-serif; fill: #172033; }
+      .repo { font: 700 17px Arial, sans-serif; fill: #172033; }
+      .text { font: 400 15px Arial, sans-serif; fill: #344256; }
+      .small { font: 400 13px Arial, sans-serif; fill: #536173; }
+      .box { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; rx: 8; }
+      .platform { fill: #eaf2ff; stroke: #4f83cc; }
+      .bu { fill: #ecf8f0; stroke: #3d8f5a; }
+      .security { fill: #fff4dc; stroke: #c58a1e; }
+      .line { stroke: #536173; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+      .dash { stroke-dasharray: 7 6; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#536173"/>
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1600" height="850"/>
+  <text class="title" x="60" y="70">Hybrid Repository Strategy</text>
+  <text class="subtitle" x="60" y="105">Central platform contracts with BU and application ownership at the edges</text>
+
+  <rect class="box platform" x="60" y="155" width="460" height="660"/>
+  <text class="section" x="90" y="195">Platform-owned repositories</text>
+
+  <rect class="box" x="90" y="225" width="400" height="90"/>
+  <text class="repo" x="115" y="260">terraform-aws-platform-modules</text>
+  <text class="text" x="115" y="288">Versioned wrapper modules and tests</text>
+
+  <rect class="box" x="90" y="340" width="400" height="90"/>
+  <text class="repo" x="115" y="375">github-actions-iac-workflows</text>
+  <text class="text" x="115" y="403">Reusable validate, plan, apply, drift workflows</text>
+
+  <rect class="box" x="90" y="455" width="400" height="90"/>
+  <text class="repo" x="115" y="490">account-factory</text>
+  <text class="text" x="115" y="518">Account vending and baseline bootstrap</text>
+
+  <rect class="box" x="90" y="570" width="400" height="90"/>
+  <text class="repo" x="115" y="605">self-service-catalog</text>
+  <text class="text" x="115" y="633">Golden paths and scaffolding templates</text>
+
+  <rect class="box" x="90" y="685" width="400" height="90"/>
+  <text class="repo" x="115" y="720">aws-iac-platform-design</text>
+  <text class="text" x="115" y="748">Reference architecture and walkthrough docs</text>
+
+  <rect class="box security" x="610" y="155" width="380" height="660"/>
+  <text class="section" x="640" y="195">Shared live composition</text>
+
+  <rect class="box" x="640" y="235" width="320" height="470"/>
+  <text class="repo" x="670" y="270">terragrunt-live</text>
+  <text class="text" x="670" y="310">root.hcl</text>
+  <text class="text" x="670" y="345">common/</text>
+  <text class="text" x="670" y="380">bu/</text>
+  <text class="text" x="670" y="415">accounts/</text>
+  <text class="text" x="670" y="450">env/</text>
+  <text class="text" x="670" y="485">regions/</text>
+  <text class="text" x="670" y="520">live/bu-a/dev/...</text>
+  <text class="text" x="670" y="555">live/bu-a/staging/...</text>
+  <text class="text" x="670" y="590">live/bu-a/prod/...</text>
+  <text class="small" x="670" y="655">CODEOWNERS splits platform, security, and BU approvals</text>
+
+  <rect class="box bu" x="1080" y="155" width="460" height="660"/>
+  <text class="section" x="1110" y="195">BU and application repositories</text>
+
+  <rect class="box" x="1110" y="235" width="400" height="105"/>
+  <text class="repo" x="1135" y="270">app-orders-infra</text>
+  <text class="text" x="1135" y="300">Service intent and app-specific infra</text>
+
+  <rect class="box" x="1110" y="370" width="400" height="105"/>
+  <text class="repo" x="1135" y="405">app-billing-infra</text>
+  <text class="text" x="1135" y="435">Catalog requests and environment overlays</text>
+
+  <rect class="box" x="1110" y="505" width="400" height="105"/>
+  <text class="repo" x="1135" y="540">bu-a-platform-config</text>
+  <text class="text" x="1135" y="570">Optional BU-level app platform settings</text>
+
+  <rect class="box" x="1110" y="640" width="400" height="105"/>
+  <text class="repo" x="1135" y="675">future app repositories</text>
+  <text class="text" x="1135" y="705">Scale without central repo bottleneck</text>
+
+  <path class="line" d="M490 270 C560 280 570 300 640 330"/>
+  <path class="line" d="M490 385 C565 395 570 430 640 470"/>
+  <path class="line" d="M490 615 C585 610 600 590 640 575"/>
+  <path class="line" d="M960 470 C1025 455 1045 430 1110 405"/>
+  <path class="line dash" d="M960 540 C1030 545 1040 560 1110 560"/>
+  <path class="line" d="M1310 340 C1310 365 1310 365 1310 370"/>
+
+</svg>
